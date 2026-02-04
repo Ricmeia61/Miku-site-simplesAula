@@ -1,0 +1,93 @@
+/* RIK_61By */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Orbitron', sans-serif !important;
+}
+
+body {
+    background-color: rgb(46, 182, 175);
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+.hero {
+    background-color: rgb(73, 73, 73);
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 4px solid rgb(255, 0, 242);
+}
+
+.menu {
+    margin-bottom: 50px;
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: rgb(255, 192, 192);
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.conteudo {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.secao {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+    padding: 30px;
+    /* FUNDO DAS SEÇÕES: Branco com 15% de opacidade */
+    background-color: rgba(255, 255, 255, 0.15); 
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.secao:hover {
+    transform: scale(1.02); /* Efeito de zoom leve ao passar o mouse */
+}
+
+.reverso {
+    flex-direction: row-reverse;
+}
+
+.secao img {
+    width: 350px;
+    height: auto;
+    max-width: 100%;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.secao h2 {
+    margin-bottom: 15px;
+    color: rgb(255, 0, 242);
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.secao p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+.footer {
+    background-color: rgb(73, 73, 73);
+    padding: 30px;
+    margin-top: 50px;
+    border-top: 4px solid rgb(255, 0, 242);
+}
