@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato - Miku Universe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="menu">
+        <a href="index.html" class="ref">Início</a>
+        <a href="sobre.html" class="ref">Sobre</a>
+        <a href="contato.html" class="ref">Contato</a>
+      </nav>
+
+      <div class="hero-content">
+        <h1>Contato</h1>
+        <p>Mande uma mensagem para o Miku Universe!</p>
+      </div>
+    </header>
+
+    <main class="conteudo">
+      <section class="secao-flex">
+        <div class="imagem-placeholder">
+          <img
+            src="https://imgs.search.brave.com/d98T_Wqy8a0pFk2hg8cBzIds7aOIZ-B9k3KWQ7LDEV8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS50ZW5vci5jb20v/WjQyemlBYkRsYW9B/QUFBTS9taWt1LW1p/a3UtaGF0c3VuZS5n/aWY.gif"
+            alt="Miku Contato"
+          />
+        </div>
+
+        <article class="texto-artigo">
+          <h2>Fale Conosco</h2>
+          <p>
+            Preencha os campos abaixo e entraremos em contato o mais rápido
+            possível.
+          </p>
+
+          <form class="formulario-miku">
+            <div class="campo">
+              <label for="nome">Nome</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Seu nome..."
+                required
+              />
+            </div>
+
+            <div class="campo">
+              <label for="email">E-mail</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="seu@email.com"
+                required
+              />
+            </div>
+
+            <div class="campo">
+              <label for="mensagem">Mensagem</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="5"
+                placeholder="Como podemos ajudar?"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="botao-enviar">Enviar Mensagem</button>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 - Hatsune Miku | RIK_61By</p>
+    </footer>
+  </body>
+</html>
